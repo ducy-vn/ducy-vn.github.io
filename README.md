@@ -1,10 +1,6 @@
 # Kontaktseite Duc
 
-Statische Seite ohne Build-Schritt: `index.html`, `impressum.html`, `datenschutz.html`, `style.css`.
-
-Vor der Veröffentlichung ausfüllen:
-
-- `impressum.html` und `datenschutz.html`: alle Angaben in `[eckigen Klammern]`
+Statische Seite ohne Build-Schritt: `index.html`, `datenschutz.html`, `style.css`.
 
 Lokal ansehen: `python3 -m http.server` im Ordner starten und http://localhost:8000 öffnen.
 

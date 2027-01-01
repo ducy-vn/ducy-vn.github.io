@@ -83,7 +83,7 @@ footer a { padding: .5rem 0; }
 
 @media (prefers-reduced-motion: reduce) { .channels svg { transition: none; } }
 
-/* Impressum und Datenschutz */
+/* Datenschutz */
 .text { max-width: 42rem; margin-inline: auto; padding: 2rem 1.25rem 4rem; }
 .text main { all: unset; display: block; }
 .text h1 { margin: 2rem 0 1.5rem; font-size: clamp(2.5rem, 11vw, 4rem); hyphens: auto; }

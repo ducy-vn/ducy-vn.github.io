@@ -4,7 +4,6 @@ Statische Seite ohne Build-Schritt: `index.html`, `impressum.html`, `datenschutz
 
 Vor der Veröffentlichung ausfüllen:
 
-- `index.html`: E-Mail-Adresse (Stelle ist kommentiert)
 - `impressum.html` und `datenschutz.html`: alle Angaben in `[eckigen Klammern]`
 
 Lokal ansehen: `python3 -m http.server` im Ordner starten und http://localhost:8000 öffnen.
